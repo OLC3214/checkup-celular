@@ -1,4 +1,12 @@
-# Check-up Celular (Android)
+# 📱 Check-up Celular — app Android de segurança e limpeza
+
+App Android que faz um **check-up completo do celular**: encontra apps espiões e suspeitos, confere a segurança do aparelho, limpa lixo e libera memória — tudo em português e com explicações simples para quem não é técnico.
+
+**Tecnologias:** Kotlin · GitHub Actions (gera e assina o APK sozinho) · GitHub Releases (o app se atualiza sozinho) · API do VirusTotal · base pública de stalkerware ([AssoEchap](https://github.com/AssoEchap/stalkerware-indicators)) · teste automático no emulador Android
+
+**O que eu fiz:** tive a ideia para atender clientes pelo WhatsApp, defini as funções e as regras de "vírus confirmado x suspeito", testei no emulador e montei o build e a atualização automáticos. Programei com a ajuda do **Claude Code**.
+
+---
 
 ## Duas varreduras
 - **Rápida (~15 s):** apps instalados, banco de apps espiões conhecidos, segurança básica e pasta Download.
