@@ -1,0 +1,18 @@
+Livre agora: 1.3 GB de 2.6 GB
+1 apps tiveram os processos em segundo plano fechados. O Android pode reabrir alguns que precisam rodar sempre (WhatsApp, por exemplo). Isso é normal.
+💾 Armazenamento
+Livre: 5.2 GB de 6.2 GB (18% usado)
+Abrir armazenamento
+🧹 Lixo
+2 arquivo(s) inúteis · 0.91 MB
+Limpar (0.91 MB)
+📦 Apps parados há mais de 30 dias
+✅ Nenhum. Você usa tudo que tem instalado.
+🗂️ Apps com mais cache
+✅ Nenhum app com cache grande.
+🔋 Bateria
+✅ Todos os apps estão na economia de bateria.
+⚡ Deixar mais rápido (manual)
+Em Opções do desenvolvedor, mude "Escala de animação" (as 3 opções) para 0,5x. O celular parece bem mais rápido. Depois desative as Opções do desenvolvedor.
+Reinicie o celular pelo menos 1 vez por semana.
+Versão 1.0.1 · Nada é apagado sem você confirmar. | Banco de apps espiões: Echap stalkerware-indicators (CC-BY 4.0).

@@ -1,0 +1,8 @@
+Configurar VirusTotal
+O VirusTotal compara cada app com ~70 antivírus e diz se ele já é um vírus conhecido. É grátis:
+1. Crie uma conta em virustotal.com | 2. Clique no seu nome > API key | 3. Copie a chave e cole aqui
+Cole a chave aqui
+A chave fica salva só neste celular. Com a chave grátis, cada app leva uns 15 segundos.
+ABRIR SITE
+CANCELAR
+SALVAR

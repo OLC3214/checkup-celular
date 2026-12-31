@@ -1,0 +1,19 @@
+⚠️ Depuração USB
+Ligada. Permite controlar o celular por cabo. Desligue se não usa.
+Abrir configuração
+✅ Opções do desenvolvedor
+Desativadas.
+⚠️ Atualização de segurança
+Última: 2023-09-05. Mais de 1 ano sem correções. Procure atualizar o sistema.
+Abrir configuração
+✅ Versão do Android
+Android 14
+✅ Root (acesso total ao sistema)
+Nenhum sinal de root.
+✅ Certificados instalados pelo usuário
+Nenhum.
+✅ VPN ativa
+Nenhuma VPN ligada.
+🧹 ARQUIVOS
+5 arquivo(s) para limpar · 0.91 MB
+Instaladores APK esquecidos, miniaturas, temporários e pastas vazias. Fotos, vídeos e documentos não são tocados.

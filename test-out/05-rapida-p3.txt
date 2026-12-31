@@ -1,0 +1,26 @@
+Nota: 42/100
+🦠 1 vírus confirmado(s). Remova agora.
+🦠 Vírus confirmados: 1
+⚠️ Apps suspeitos: 0 (0 alto, 0 médio, 0 baixo)
+🔒 Pontos de segurança: 3
+🧹 Lixo encontrado: 0.91 MB
+ | O que foi comparado:
+• Banco de apps espiões: 117 famílias (atualizado agora)
+• VirusTotal (~70 antivírus): Só na varredura completa
+• Tempo: 1s
+🦠 VÍRUS CONFIRMADOS
+Estes estão em bancos de dados de vírus. Desinstale agora.
+Check-up Celular
+com.thetruth
+🦠 App espião conhecido: TheTruthSpy
+• Está no banco de apps espiões conhecidos (TheTruthSpy)
+• Instalado fora da loja oficial
+• Pode instalar outros apps
+Desinstalar
+Detalhes
+🔒 SEGURANÇA DO CELULAR
+⚠️ Bloqueio de tela
+O celular está sem senha. Qualquer pessoa abre.
+Abrir configuração
+⚠️ Depuração USB
+Ligada. Permite controlar o celular por cabo. Desligue se não usa.

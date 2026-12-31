@@ -1,0 +1,28 @@
+Configurar VirusTotal
+Deixa a varredura completa mais forte
+Ajuda no WhatsApp
+(14) 99626-1877
+Resultado da varredura completa
+Nota: 42/100
+🦠 1 vírus confirmado(s). Remova agora.
+🦠 Vírus confirmados: 1
+⚠️ Apps suspeitos: 0 (0 alto, 0 médio, 0 baixo)
+🔒 Pontos de segurança: 3
+🧹 Lixo encontrado: 0.91 MB
+ | O que foi comparado:
+• Banco de apps espiões: 117 famílias (atualizado agora)
+• VirusTotal (~70 antivírus): Não configurado
+• Tempo: 0s
+Configurar VirusTotal
+🦠 VÍRUS CONFIRMADOS
+Estes estão em bancos de dados de vírus. Desinstale agora.
+Check-up Celular
+com.thetruth
+🦠 App espião conhecido: TheTruthSpy
+• Está no banco de apps espiões conhecidos (TheTruthSpy)
+• Instalado fora da loja oficial
+• Pode instalar outros apps
+• Assinado com certificado de teste (apps legítimos não usam)
+• Instalado há 0 dia(s)
+Desinstalar
+Detalhes

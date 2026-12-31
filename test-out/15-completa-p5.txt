@@ -1,0 +1,20 @@
+✅ Versão do Android
+Android 14
+✅ Root (acesso total ao sistema)
+Nenhum sinal de root.
+✅ Certificados instalados pelo usuário
+Nenhum.
+✅ VPN ativa
+Nenhuma VPN ligada.
+🧹 ARQUIVOS
+5 arquivo(s) para limpar · 0.91 MB
+Instaladores APK esquecidos, miniaturas, temporários e pastas vazias. Fotos, vídeos e documentos não são tocados.
+Limpar tudo (0.91 MB)
+WhatsApp-atualizado.apk
+Instalador APK esquecido · 0.91 MB
+/storage/emulated/0/Download
+.thumbnails
+Miniaturas (o sistema recria) · 36 B
+/storage/emulated/0/Music
+.thumbnails
+Miniaturas (o sistema recria) · 36 B

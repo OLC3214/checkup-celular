@@ -1,0 +1,20 @@
+Instalador APK esquecido · 0.91 MB
+/storage/emulated/0/Download
+.thumbnails
+Miniaturas (o sistema recria) · 36 B
+/storage/emulated/0/Music
+.thumbnails
+Miniaturas (o sistema recria) · 36 B
+/storage/emulated/0/Pictures
+.thumbnails
+Miniaturas (o sistema recria) · 36 B
+/storage/emulated/0/Movies
+teste.tmp
+Arquivo temporário · 5 B
+/storage/emulated/0/Download
+Cache dos outros apps
+O Android não deixa um app limpar o cache dos outros. Abra o armazenamento e limpe o cache dos apps maiores (WhatsApp, Instagram, Chrome...).
+Abrir armazenamento
+App que não deixa desinstalar?
+Reinicie em Modo Seguro: segure o botão de desligar e depois segure "Desligar" na tela. Nesse modo, apps baixados ficam travados e dá pra desinstalar normalmente.
+Versão 1.0.1 · Nada é apagado sem você confirmar. | Banco de apps espiões: Echap stalkerware-indicators (CC-BY 4.0).
